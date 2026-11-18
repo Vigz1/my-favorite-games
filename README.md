@@ -52,6 +52,13 @@ I tested the website at different viewport widths using Chrome DevTools.
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
+## JavaScript Debugging Exercise
+- Bug: The game count stopped appearing on the homepage.
+- Cause: JavaScript was selecting an incorrect element ID (`game-count-missing`) instead of `game-count`.
+- Investigation: Checked the homepage and inspected the JavaScript selector.
+- Fix: Restored the correct ID (`game-count`).
+- Lesson: Not all bugs produce console errors. Some are identified by observing unexpected page behaviour.
+
 ## Links
 - **Live Website:** https://my-favorite-games-nine.vercel.app/
 - **GitHub Repository:** https://github.com/Vigz1/my-favorite-games

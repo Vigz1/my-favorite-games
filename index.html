@@ -33,34 +33,82 @@
 
     <!-- Featured Games Section: Highlights three favorite games and explains why they are enjoyable. -->
     <h2>Featured Games</h2>
+
+    <input type="text" id="game-search" placeholder="Search for a game...">
+
+    <div class="genre-filters">
+    <button class="genre-filter" data-genre="all">All Games</button>
+    <button class="genre-filter" data-genre="action">Action</button>
+    <button class="genre-filter" data-genre="adventure">Adventure</button>
+    <button class="genre-filter" data-genre="fighting">Fighting</button>
+</div>
+
+
+    <p id="game-count"> </p>
     <div class="games-container">
     <!-- Grand Theft Auto IV: Describes why GTA IV is one of my favorite games. -->
-    <div class="game-card">
+    <div class="game-card" data-genre="action">
         <h3>Grand Theft Auto IV</h3>
         <p>I enjoy GTA IV because of its story, atmosphere, and open-world gameplay.</p>
         <img src="images/gta-iv.jpeg" alt="Grand Theft Auto IV">
+        <div class="game-details">
+    <p><strong>Developer:</strong> Rockstar North</p>
+    <p><strong>Release Year:</strong> 2008</p>
+    <p><strong>Genre:</strong> Action-Adventure</p>
+    <p><strong>Setting:</strong> Liberty City</p>
+</div>
+
+<button class="details-button">View Details</button>
     </div>
 
     <!-- Mortal Kombat X: Describes why Mortal Kombat X is one of my favorite fighting games. -->
-    <div class="game-card">
+    <div class="game-card" data-genre="fighting">
     <h3>Mortal Kombat X</h3>
     <p>Mortal Kombat X is one of my favorite fighting games because of its combat and characters.</p>
     <img src="images/mkx.jpeg" alt="Mortal Kombat X">
+    <div class="game-details">
+    <p><strong>Developer:</strong> NetherRealm Studios</p>
+    <p><strong>Release Year:</strong> 2015</p>
+    <p><strong>Genre:</strong> Fighting</p>
+    <p><strong>Setting:</strong> Earthrealm and Outworld</p>
+</div>
+
+<button class="details-button">View Details</button>
     </div>
 
     <!-- Just Cause 3: Describes why Just Cause 3 is one of my favorite open-world games. -->
-    <div class="game-card">
+    <div class="game-card" data-genre="adventure">
     <h3>Just Cause 3</h3>
     <p>I like Just Cause 3 because of its open world, freedom, and chaotic gameplay.</p>
     <img src="images/jc3.jpeg" alt="Just Cause 3">
+    <div class="game-details">
+    <p><strong>Developer:</strong> Avalanche Studios</p>
+    <p><strong>Release Year:</strong> 2015</p>
+    <p><strong>Genre:</strong> Action-Adventure</p>
+    <p><strong>Setting:</strong> Medici</p>
+</div>
+
+
+
+<button class="details-button">View Details</button>
     </div>
     </div>
+
+    
 </section>
 </main>
+
+<form id="random-game-form">
+    <button type="submit">Pick a Random Game</button>
+</form>
+
+<p id="random-game-result"></p>
+
 
 <!-- Footer: Displays the copyright information for the website. -->
 <footer>
     <p>&copy; 2026 My Favorite Games</p>
 </footer>
+<script src="js/script.js"></script>
 </body>
 </html>
