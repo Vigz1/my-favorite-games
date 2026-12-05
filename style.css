@@ -96,6 +96,8 @@ form {
 form label {
     display: block;
     margin-bottom: 8px;
+    text-align: left;
+    color: black;
 }
 
 form input,
@@ -335,4 +337,14 @@ nav a {
 .details-button:hover {
     background-color: #10557e;
     transform: translateY(-2px);
+}
+
+/* Form validation error messages */
+.error-message {
+    display: block;
+    color: red;
+    text-align: left;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    margin-bottom: 10px;
 }

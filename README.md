@@ -1,17 +1,24 @@
 # My Favorite Games
+
 ![My Favorite Games Website Preview](images/website-preview.png)
+
 A simple three-page website showcasing some of my favorite video games.
 
 ## About
+
 This website is a collection of some of my favorite video games. It includes information about the games I enjoy and a contact form for visitors to send game recommendations or messages.
 
 ## Pages
+
 - **Home:** Introduces the website and highlights three favorite games.
 - **About:** Explains my gaming interests and why I enjoy these games.
 - **Contact:** Includes a form where visitors can send their name, email, and message.
 
 ## Technologies Used
+
 - HTML5
+- CSS3
+- JavaScript
 - Git
 - GitHub
 - Vercel
@@ -25,9 +32,7 @@ This website is a collection of some of my favorite video games. It includes inf
 
 ### CSS Box Model
 
-The CSS box model consists of content, padding, border, and margin.
-Padding creates space inside an element, while margin creates space outside it.
-
+The CSS box model consists of content, padding, border, and margin. Padding creates space inside an element, while margin creates space outside it.
 
 ## Flexbox vs. CSS Grid
 
@@ -46,20 +51,47 @@ I tested the website at different viewport widths using Chrome DevTools.
 | 1024px | Desktop breakpoint | Passed |
 | 1440px | Large desktop layout | Passed |
 
+## JavaScript Features
+
+### Game Search and Filtering
+- Search games by title as users type.
+- Filter games by genre.
+- Combine search and genre filters.
+
+### Interactive Game Cards
+- Expand and collapse individual game details.
+
+### Random Game Picker
+- Select a random game from the featured games.
+- Display the selected game to the visitor.
+
+### Form Validation
+- Validate name, email, and message fields.
+- Display specific error messages when fields are invalid.
+- Validate input as users type.
+- Automatically clear error messages when fields become valid.
+- Prevent form submission when required fields are invalid.
+- Display a success message after successful validation.
+- Reset the form after successful validation.
+
+**Note:** The contact form currently performs client-side validation only. It does not send or store submitted messages.
+
+## JavaScript Debugging Exercise
+
+- **Bug:** The game count stopped appearing on the homepage.
+- **Cause:** JavaScript was selecting an incorrect element ID (`game-count-missing`) instead of `game-count`.
+- **Investigation:** Checked the homepage and inspected the JavaScript selector.
+- **Fix:** Restored the correct ID (`game-count`).
+- **Lesson:** Not all bugs produce console errors. Some are identified by observing unexpected page behaviour.
+
 ## How to Run Locally
 
 1. Clone or download this repository.
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
-## JavaScript Debugging Exercise
-- Bug: The game count stopped appearing on the homepage.
-- Cause: JavaScript was selecting an incorrect element ID (`game-count-missing`) instead of `game-count`.
-- Investigation: Checked the homepage and inspected the JavaScript selector.
-- Fix: Restored the correct ID (`game-count`).
-- Lesson: Not all bugs produce console errors. Some are identified by observing unexpected page behaviour.
-
 ## Links
+
 - **Live Website:** https://my-favorite-games-nine.vercel.app/
 - **GitHub Repository:** https://github.com/Vigz1/my-favorite-games
 
