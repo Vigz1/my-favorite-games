@@ -124,6 +124,7 @@ const nameError = document.querySelector("#name-error");
 const emailError = document.querySelector("#email-error");
 const messageError = document.querySelector("#message-error");
 
+if (contactForm) {
 // Validate the name field
 function validateName() {
     if (nameInput.value.trim() === "") {
@@ -190,3 +191,4 @@ contactForm.addEventListener("submit", function(event) {
         contactForm.reset();
     }
 });
+}

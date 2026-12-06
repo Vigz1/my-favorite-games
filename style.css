@@ -242,9 +242,8 @@ nav a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
-    padding: 10px;
+    min-height: 44px;
+    padding: 10px 14px;
     box-sizing: border-box;
 }
 
@@ -347,4 +346,17 @@ nav a {
     font-size: 0.85rem;
     margin-top: 5px;
     margin-bottom: 10px;
+}
+
+@media (max-width: 480px) {
+    nav {
+        gap: 8px;
+        padding: 10px 0;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
 }

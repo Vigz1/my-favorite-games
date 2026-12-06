@@ -45,11 +45,9 @@ I tested the website at different viewport widths using Chrome DevTools.
 | Viewport | Description | Result |
 |---|---|---|
 | 375px | Mobile layout | Passed |
-| 767px | Just before tablet breakpoint | Passed |
-| 768px | Tablet breakpoint | Passed |
-| 1023px | Just before desktop breakpoint | Passed |
-| 1024px | Desktop breakpoint | Passed |
-| 1440px | Large desktop layout | Passed |
+| 768px | Tablet layout | Passed |
+| 1366px | Desktop layout | Passed |
+
 
 ## JavaScript Features
 
@@ -98,3 +96,18 @@ I tested the website at different viewport widths using Chrome DevTools.
 ## Author
 
 Created by Francis Akabogu as part of my AI Frontend Web Development learning journey.
+
+## Accessibility
+
+- Added alternative text to game images.
+- Used labels associated with form inputs.
+- Included visible keyboard focus indicators for interactive elements.
+- Added form validation messages to help users identify errors.
+- Used semantic HTML elements to organise page content.
+
+## Improvements
+
+- Fixed JavaScript execution on pages without a contact form.
+- Improved mobile navigation spacing and link sizing.
+- Reviewed page layouts across mobile, tablet, and desktop screens.
+- Tested interactive features and checked the browser console for errors.
