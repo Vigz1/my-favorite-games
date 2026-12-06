@@ -93,6 +93,12 @@ I tested the website at different viewport widths using Chrome DevTools.
 - **Live Website:** https://my-favorite-games-nine.vercel.app/
 - **GitHub Repository:** https://github.com/Vigz1/my-favorite-games
 
+## Project Demonstration
+
+Watch the 3–5 minute project walkthrough:
+
+[Watch Module 11 Demo](demo/module-11-demo.mp4)
+
 ## Author
 
 Created by Francis Akabogu as part of my AI Frontend Web Development learning journey.
